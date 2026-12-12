@@ -1,5 +1,10 @@
 # Data Science — Python Practice
 
+<div align="center">
+  <img src="assets/repository-icon.svg" alt="Data science repository icon" width="112"/>
+</div>
+
+> A learning repository documenting practical exercises in data wrangling and exploratory data preparation with Python.
 > A learning repository documenting practical exercises in data wrangling and exploratory data preparation with Python.
 
 [![Python](https://img.shields.io/badge/Python-Data%20Science-3776AB?logo=python&logoColor=white)](https://www.python.org/)
