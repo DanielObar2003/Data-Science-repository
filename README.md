@@ -1,10 +1,8 @@
-# Data Science — Python Practice> A learning repository documenting practical exercises in data wrangling and exploratory data preparation with Python.
+# Data Science — Python Practice
 
 <div align="center">
-  <img src="assets/repository-banner.svg" alt="DATA SCIENCE — repository banner" width="100%"/>
+  <img src="assets/repository-banner.svg" alt="DATA SCIENCE — Python analytics" width="100%"/>
 </div>
-
-> A learning repository documenting practical exercises in data wrangling and exploratory data preparation with Python.
 
 [![Python](https://img.shields.io/badge/Python-Data%20Science-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-Data%20Manipulation-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
